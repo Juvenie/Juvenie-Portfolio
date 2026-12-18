@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio de Veus Juvenie</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4eee8;
+    color: #302b32;
+    line-height: 1.7;
+}
+
+header {
+    background: #302b32;
+    color: #f8eee7;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #f8eee7;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d9b8c8;
+}
+
+.hero {
+    min-height: 550px;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg, #e6d3d9, #f4eee8);
+}
+
+.hero .small {
+    color: #876477;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.1;
+    max-width: 850px;
+    margin-bottom: 25px;
+    color: #302b32;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #625761;
+}
+
+.button {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 30px;
+    padding: 13px 25px;
+    background: #795b70;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background: #594253;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.section-label {
+    color: #94748a;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+h2.section-title {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #302b32;
+}
+
+.about {
+    background: #fffaf6;
+}
+
+.about p {
+    max-width: 850px;
+    color: #655d63;
+    font-size: 17px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #fffaf6;
+    padding: 30px;
+    border: 1px solid #e8dce1;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #795b70;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.card p {
+    color: #655d63;
+    font-size: 15px;
+}
+
+.learning {
+    background: #e9dce2;
+}
+
+.learning-box {
+    background: #fffaf6;
+    padding: 35px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.learning-box h3 {
+    color: #795b70;
+    margin-bottom: 15px;
+}
+
+.learning-box ul {
+    padding-left: 22px;
+    color: #655d63;
+}
+
+.learning-box li {
+    margin-bottom: 10px;
+}
+
+.certificate {
+    background: #fffaf6;
+    text-align: center;
+}
+
+.certificate p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #655d63;
+}
+
+.certificate a {
+    color: #795b70;
+    font-weight: bold;
+}
+
+.contact {
+    background: #302b32;
+    color: #f8eee7;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #f8eee7 !important;
+}
+
+.contact p {
+    color: #d9cbd3;
+}
+
+footer {
+    background: #241f25;
+    color: #c9bac3;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    header {
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+        margin-right: 14px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>VEUS JUVENIE</h2>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#apprentissage">Apprentissage</a>
+        <a href="#certificat">Certification</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+    <p class="small">Portfolio académique · 2026</p>
+    <h1>Portfolio de Veus Juvenie</h1>
+    <p>
+        Étudiante au Collège Catts Pressoir, je m'intéresse aux nouvelles
+        technologies, à l'intelligence artificielle et à la découverte
+        de nouvelles connaissances.
+    </p>
+    <a href="#apropos" class="button">Découvrir mon parcours</a>
+</section>
+
+<section class="about" id="apropos">
+    <p class="section-label">Présentation</p>
+    <h2 class="section-title">À propos de moi</h2>
+    <p>
+        Je suis une étudiante curieuse et motivée, toujours prête à apprendre
+        et à développer de nouvelles compétences. En dehors de mes études,
+        je suis particulièrement passionnée par la musique, notamment le
+        violon. Cet intérêt m'a appris l'importance de la patience, de la
+        concentration et de la discipline.
+        <br><br>
+        Mon intérêt pour le numérique m'a également conduite à découvrir
+        l'intelligence artificielle et ses possibilités. À travers ce
+        portfolio, je présente une partie de mon parcours d'apprentissage
+        sur Cisco Networking Academy.
+    </p>
+</section>
+
+<section>
+    <p class="section-label">Compétences</p>
+    <h2 class="section-title">Ce que je développe</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Intelligence artificielle</h3>
+            <p>
+                Comprendre les principes fondamentaux de l'IA et son
+                influence dans notre quotidien.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Esprit critique</h3>
+            <p>
+                Apprendre à analyser les informations et à utiliser
+                les outils numériques avec discernement.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Création de prompts</h3>
+            <p>
+                Découvrir comment formuler des instructions claires
+                pour obtenir des réponses pertinentes avec l'IA.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Apprentissage continu</h3>
+            <p>
+                Développer ma curiosité, mon autonomie et ma capacité
+                à apprendre de nouvelles technologies.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="learning" id="apprentissage">
+    <p class="section-label">Mon parcours numérique</p>
+    <h2 class="section-title">Introduction to Modern AI</h2>
+
+    <div class="learning-box">
+        <h3>Cisco Networking Academy</h3>
+        <p>
+            Dans le cadre de mon parcours sur Cisco Networking Academy,
+            j'ai suivi le cours « Introduction to Modern AI » afin de
+            mieux comprendre le fonctionnement et les applications
+            de l'intelligence artificielle moderne.
+        </p>
+
+        <br>
+
+        <h3>Mes principaux apprentissages</h3>
+        <ul>
+            <li>Comprendre ce qu'est l'intelligence artificielle.</li>
+            <li>Découvrir les différentes formes d'intelligence artificielle.</li>
+            <li>Comprendre les bases de l'IA générative.</li>
+            <li>Découvrir le fonctionnement des modèles d'intelligence artificielle.</li>
+            <li>Apprendre à créer des prompts clairs et efficaces.</li>
+            <li>Identifier les avantages et les limites de l'IA.</li>
+            <li>Réfléchir à l'utilisation responsable et éthique de cette technologie.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="certificate" id="certificat">
+    <p class="section-label">Reconnaissance</p>
+    <h2 class="section-title">Ma certification</h2>
+    <p>
+        Cette formation représente une étape importante dans mon
+        apprentissage du numérique. Elle m'a permis d'enrichir mes
+        connaissances et de mieux comprendre les enjeux de l'intelligence
+        artificielle.
+        <br><br>
+        <a href="https://www.netacad.com/courses/introduction-to-modern-ai?courseLang=en-US" target="_blank">
+            Consulter le cours sur Cisco Networking Academy
+        </a>
+    </p>
+</section>
+
+<section class="contact">
+    <p class="section-label">Pour conclure</p>
+    <h2 class="section-title">Apprendre aujourd'hui, construire demain.</h2>
+    <p>
+        Ce portfolio témoigne de ma curiosité, de mon engagement
+        et de ma volonté de continuer à apprendre.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    © 2026 — Portfolio de Veus Juvenie | Collège Catts Pressoir
+</footer>
+
+</body>
+</html>
